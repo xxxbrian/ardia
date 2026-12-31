@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-31T22:18:52.453Z",
+ "defaultBranch": "main",
+ "mainSha": "b371004d6ee1d6a2976781feb2fcb554557f6ae4",
+ "autoMergeAllowed": false,
+ "prs": [],
+ "actions": [],
+ "state": {
+  "stalled": {},
+  "jsonTried": {},
+  "visualByHead": {},
+  "uiSurfaceByHead": {},
+  "examinedRuns": [],
+  "reads": {}
+ }
+}
